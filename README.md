@@ -2,7 +2,7 @@
 
 Risk prioritization and deduplication for security scanner output. RiskLens turns overlapping findings from several scanners into one ranked, ticket-ready list.
 
-Built by an 8-member team for the Cognizant NPN Cybersecurity 2027 hackathon.
+A project built for the Cognizant NPN Cybersecurity 2027 hackathon.
 
 ## How it works
 
