@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nmaprun scanner="nmap" args="nmap -sV --script vuln juice-shop.local" start="1786435500">
+  <host starttime="1786435500" endtime="1786435600">
+    <address addr="10.0.0.15" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="juice-shop.local" type="user"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="3000">
+        <state state="open" reason="syn-ack"/>
+        <service name="http" product="Node.js Express" version="4.18.2"/>
+        <script id="vulners" output="CVE-2022-24999&#9;7.5&#9;https://vulners.com/cve/CVE-2022-24999 qs Prototype Pollution vulnerability detected in Express dependency chain, exploitable via crafted request query strings."/>
+      </port>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="syn-ack"/>
+        <service name="ssh" product="OpenSSH" version="8.2p1"/>
+        <script id="ssh2-enum-algos" output="encryption_algorithms: aes128-ctr, aes192-ctr, aes256-ctr"/>
+      </port>
+      <port protocol="tcp" portid="6379">
+        <state state="open" reason="syn-ack"/>
+        <service name="redis" product="Redis" version="5.0.7"/>
+        <script id="redis-info" output="Redis instance reachable without authentication (requirepass not set) - unauthenticated access to all keys and CONFIG commands."/>
+      </port>
+    </ports>
+  </host>
+</nmaprun>

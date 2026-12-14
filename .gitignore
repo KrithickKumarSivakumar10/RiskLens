@@ -1,0 +1,38 @@
+# SQLite DB — local demo/dev state, never commit real findings data
+findings.db
+*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Pipeline output
+backend/output/
+
+# Env / secrets
+.env
+
+venv/
+__pycache__/
+node_modules/
+.env
+*.db
+*.bak
+tools/
+scan-targets/
+backend/output/
+
+venv/
+__pycache__/
+node_modules/
+.env
+*.db
+*.bak
+tools/
+scan-targets/
+backend/output/
+scan-output/
+dashboard/web-backup-*/

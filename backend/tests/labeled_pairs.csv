@@ -1,0 +1,8 @@
+finding_a_title,finding_b_title,same_asset_port,is_true_duplicate,notes
+Cross Site Scripting (Reflected),Reflected Cross-Site Scripting,yes,1,same vuln worded differently by ZAP vs Nuclei
+SQL Injection,OWASP Juice Shop Login SQL Injection,yes,1,same vuln different scanner naming
+X-Content-Type-Options Header Missing,Absence of Anti-CSRF Tokens,yes,0,different findings on same endpoint - must NOT merge
+Outdated jQuery Version Detected,Outdated jQuery Version Detected,yes,1,identical title different scanner
+qs Prototype Pollution,vulners finding on http (3000/tcp),yes,1,same CVE-2022-24999 different report format
+Absence of Anti-CSRF Tokens,X-Content-Type-Options Header Missing,yes,0,two distinct low-severity header/config issues
+Cross Site Scripting (Reflected),SQL Injection,yes,0,two distinct high-severity issues on same endpoint - must NOT merge

@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.80 scan initiated Tue Aug 25 00:35:02 2026 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sV -&#45;script vuln,default -p 1-10000 -oX &quot;C:\\Users\\pragp\\Downloads\\npn-hackathon(edited file)\\npn-hackathon\\backend\\fixtures\\nmap_report_real2.xml&quot; localhost -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sV -&#45;script vuln,default -p 1-10000 -oX &quot;C:\\Users\\pragp\\Downloads\\npn-hackathon(edited file)\\npn-hackathon\\backend\\fixtures\\nmap_report_real2.xml&quot; localhost" start="1787598302" startstr="Tue Aug 25 00:35:02 2026" version="7.80" xmloutputversion="1.04">
+<scaninfo type="syn" protocol="tcp" numservices="10000" services="1-10000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1787598315" endtime="1787599030"><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="user"/>
+</hostnames>
+<ports><extraports state="closed" count="9984">
+<extrareasons reason="resets" count="9984"/>
+</extraports>
+<port protocol="tcp" portid="135"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="msrpc" product="Microsoft Windows RPC" ostype="Windows" method="probed" conf="10"><cpe>cpe:/o:microsoft:windows</cpe></service><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/></port>
+<port protocol="tcp" portid="137"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="netbios-ns" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="microsoft-ds" method="table" conf="3"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/></port>
+<port protocol="tcp" portid="1434"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="tcpwrapped" method="probed" conf="8"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/></port>
+<port protocol="tcp" portid="1763"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="landesk-rc" servicefp="SF-Port1763-TCP:V=7.80%T=SSL%I=7%D=8/25%Time=6A8C961D%P=i686-pc-windows-windows%r(GetRequest,E,&quot;HTTP/1\.0\x200\r\n\r\n&quot;)%r(HTTPOptions,E,&quot;HTTP/1\.0\x200\r\n\r\n&quot;)%r(FourOhFourRequest,E,&quot;HTTP/1\.0\x200\r\n\r\n&quot;);" tunnel="ssl" method="table" conf="3"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="fingerprint-strings" output="&#xa;  FourOhFourRequest, GetRequest, HTTPOptions: &#xa;    HTTP/1.0 0"><elem key="FourOhFourRequest, GetRequest, HTTPOptions">&#xa;    HTTP/1.0 0</elem>
+</script><script id="ssl-cert" output="Subject: commonName=localhost/organizationName=ZAP/countryName=xx&#xa;Subject Alternative Name: DNS:localhost&#xa;Not valid before: 2026-07-25T19:05:45&#xa;Not valid after:  2027-07-28T19:05:45"><table key="subject">
+<elem key="commonName">localhost</elem>
+<elem key="countryName">xx</elem>
+<elem key="organizationName">ZAP</elem>
+<elem key="organizationalUnitName">Zed Attack Proxy Project</elem>
+<elem key="emailAddress">zaproxy-develop@googlegroups.com</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">Zed Attack Proxy Root CA</elem>
+<elem key="countryName">xx</elem>
+<elem key="organizationName">ZAP Root CA</elem>
+<elem key="organizationalUnitName">ZAP Root CA</elem>
+<elem key="localityName">65f93c83f8fa8cf</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">BIGNUM: 06E947A0</elem>
+<elem key="exponent">BIGNUM: 06E94750</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="value">30:82:01:22:30:0D:06:09:2A:86:48:86:F7:0D:01:01:01:05:00:03:82:01:0F:00:30:82:01:0A:02:82:01:01:00:99:74:E6:14:9E:FD:12:6A:DA:BD:5E:63:B9:64:D1:54:94:01:93:F1:A6:66:3A:75:AC:3D:17:45:5C:33:8F:1D:56:2C:8C:FF:B3:EC:CC:B5:7E:82:0E:3A:F9:02:2C:C0:6A:9F:E1:09:93:99:02:59:17:3A:AF:93:FD:2D:28:F8:93:EA:5A:89:2D:F8:4E:41:43:BF:FE:82:AE:FE:A4:14:1A:5B:A4:40:1B:B6:28:E8:85:7B:61:9E:7E:11:D7:05:D4:1D:30:44:BA:8A:87:89:D4:E5:9A:E9:81:1B:5F:1A:E4:79:4A:85:83:6C:28:58:5C:6A:72:4F:46:92:07:EF:00:DF:66:F6:1B:29:3F:9B:DA:CE:89:57:F9:62:23:FF:7E:48:C7:A2:2B:5F:E4:4D:16:05:22:3A:D6:88:92:53:C4:64:BC:93:38:22:83:ED:44:FB:BC:2A:8A:9D:52:67:34:DF:80:AE:44:0C:80:6F:F2:53:26:07:16:44:F7:DB:CB:7E:F5:C7:68:3E:2C:22:36:06:3B:46:9A:D5:FB:64:CD:A9:C5:6F:D5:D1:BA:10:00:A0:5E:2C:02:B8:91:E1:C3:16:E1:9F:DA:C4:28:E0:3C:D3:C6:2F:C8:E7:39:7F:BA:22:AA:61:91:21:F0:A2:E5:0D:01:E7:3B:A3:4E:93:02:03:01:00:01</elem>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+</table>
+<table>
+<elem key="value">keyid:30:82:01:22:30:0D:06:09:2A:86:48:86:F7:0D:01:01:01:05:00:03:82:01:0F:00:30:82:01:0A:02:82:01:01:00:BB:6B:19:9C:19:61:A8:9D:35:D5:E6:71:DB:6F:03:EF:C7:6B:5B:3D:D0:80:C6:11:DD:5D:E8:99:30:BA:2D:83:13:48:8A:0F:FB:FE:48:04:45:80:69:C9:B2:88:9C:10:36:FC:F1:53:8C:41:9F:0B:5B:1F:E8:A1:97:89:D1:FB:0B:48:BE:4E:AA:DA:C3:59:4E:5E:69:95:97:39:00:11:9B:F5:27:BE:FB:9C:CE:C2:16:46:D4:CC:F9:C7:FF:86:6B:0C:6C:D3:84:4F:FC:4A:E9:E3:97:8A:E2:40:20:FB:EF:F5:9E:9E:B0:BB:82:E0:74:BD:22:BE:C2:25:A8:00:44:BE:C0:85:D6:94:21:C7:9F:37:20:39:FD:5A:3E:7A:81:59:2E:83:4A:A8:11:7B:A4:50:74:39:34:28:87:9A:89:23:8D:0D:0B:C5:76:A3:00:3A:DE:DC:1E:3A:DF:B6:67:6E:A2:08:DE:BC:4E:D8:F3:67:F6:FB:2D:5F:C8:3C:9E:41:D0:FD:5C:E6:F3:E3:C1:32:57:3F:EE:5D:E0:3D:28:42:09:BA:69:03:98:59:C1:C8:54:60:8B:1B:99:D4:21:5B:9E:B6:33:E1:89:39:8B:8D:01:F9:B4:D4:7B:E3:0B:82:44:64:6A:05:52:73:A6:76:17:9F:DB:67:B0:67:02:03:01:00:01&#xa;</elem>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+</table>
+<table>
+<elem key="value">CA:FALSE</elem>
+<elem key="name">X509v3 Basic Constraints</elem>
+</table>
+<table>
+<elem key="value">TLS Web Server Authentication</elem>
+<elem key="name">X509v3 Extended Key Usage</elem>
+</table>
+<table>
+<elem key="value">DNS:localhost</elem>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-07-25T19:05:45</elem>
+<elem key="notAfter">2027-07-28T19:05:45</elem>
+</table>
+<elem key="md5">3c8edd8c13640de722178a11fcbd78ae</elem>
+<elem key="sha1">95d4179752ac39fb0a6b26769ff797ed1e48ffe9</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIGKDCCBRCgAwIBAgIGBqpoE9ktMA0GCSqGSIb3DQEBCwUAMHYxITAfBgNVBAMM&#xa;GFplZCBBdHRhY2sgUHJveHkgUm9vdCBDQTEYMBYGA1UEBwwPNjVmOTNjODNmOGZh&#xa;OGNmMRQwEgYDVQQKDAtaQVAgUm9vdCBDQTEUMBIGA1UECwwLWkFQIFJvb3QgQ0Ex&#xa;CzAJBgNVBAYTAnh4MB4XDTI2MDcyNTE5MDU0NVoXDTI3MDcyODE5MDU0NVowgYMx&#xa;EjAQBgNVBAMMCWxvY2FsaG9zdDEhMB8GA1UECwwYWmVkIEF0dGFjayBQcm94eSBQ&#xa;cm9qZWN0MQwwCgYDVQQKDANaQVAxCzAJBgNVBAYTAnh4MS8wLQYJKoZIhvcNAQkB&#xa;FiB6YXByb3h5LWRldmVsb3BAZ29vZ2xlZ3JvdXBzLmNvbTCCASIwDQYJKoZIhvcN&#xa;AQEBBQADggEPADCCAQoCggEBAJl05hSe/RJq2r1eY7lk0VSUAZPxpmY6daw9F0Vc&#xa;M48dViyM/7PszLV+gg46+QIswGqf4QmTmQJZFzqvk/0tKPiT6lqJLfhOQUO//oKu&#xa;/qQUGlukQBu2KOiFe2GefhHXBdQdMES6ioeJ1OWa6YEbXxrkeUqFg2woWFxqck9G&#xa;kgfvAN9m9hspP5vazolX+WIj/35Ix6IrX+RNFgUiOtaIklPEZLyTOCKD7UT7vCqK&#xa;nVJnNN+ArkQMgG/yUyYHFkT328t+9cdoPiwiNgY7RprV+2TNqcVv1dG6EACgXiwC&#xa;uJHhwxbhn9rEKOA808YvyOc5f7oiqmGRIfCi5Q0B5zujTpMCAwEAAaOCAqwwggKo&#xa;MIIBMwYDVR0OBIIBKgSCASYwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB&#xa;AQCZdOYUnv0Satq9XmO5ZNFUlAGT8aZmOnWsPRdFXDOPHVYsjP+z7My1foIOOvkC&#xa;LMBqn+EJk5kCWRc6r5P9LSj4k+paiS34TkFDv/6Crv6kFBpbpEAbtijohXthnn4R&#xa;1wXUHTBEuoqHidTlmumBG18a5HlKhYNsKFhcanJPRpIH7wDfZvYbKT+b2s6JV/li&#xa;I/9+SMeiK1/kTRYFIjrWiJJTxGS8kzgig+1E+7wqip1SZzTfgK5EDIBv8lMmBxZE&#xa;99vLfvXHaD4sIjYGO0aa1ftkzanFb9XRuhAAoF4sAriR4cMW4Z/axCjgPNPGL8jn&#xa;OX+6IqphkSHwouUNAec7o06TAgMBAAEwggE3BgNVHSMEggEuMIIBKoCCASYwggEi&#xa;MA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC7axmcGWGonTXV5nHbbwPvx2tb&#xa;PdCAxhHdXeiZMLotgxNIig/7/kgERYBpybKInBA2/PFTjEGfC1sf6KGXidH7C0i+&#xa;Tqraw1lOXmmVlzkAEZv1J777nM7CFkbUzPnH/4ZrDGzThE/8Sunjl4riQCD77/We&#xa;nrC7guB0vSK+wiWoAES+wIXWlCHHnzcgOf1aPnqBWS6DSqgRe6RQdDk0KIeaiSON&#xa;DQvFdqMAOt7cHjrftmduogjevE7Y82f2+y1fyDyeQdD9XObz48EyVz/uXeA9KEIJ&#xa;umkDmFnByFRgixuZ1CFbnrYz4Yk5i40B+bTUe+MLgkRkagVSc6Z2F5/bZ7BnAgMB&#xa;AAEwCQYDVR0TBAIwADATBgNVHSUEDDAKBggrBgEFBQcDATAUBgNVHREEDTALggls&#xa;b2NhbGhvc3QwDQYJKoZIhvcNAQELBQADggEBAKqMzMkofjOH7nhUvrxTwCAsJ4vK&#xa;JqQLr0+ExdCLX21aIuPzsmw6CWbSra+hdKPOzPdkd7UiMIwIXFrpn1X36IsFHrfS&#xa;lov9/yCePDdH72uE7v4fMszNlJ4ecS0zx1AA7LcZtiBihUbbB9iO4G/DXdx3AXjY&#xa;Xc/BQOoLjPFfnrLx/5FDhOtUoBq/U5dzMfcgyFul4DioAeRFeKwU//6LjYoiOAgt&#xa;PHAkTDt5rfK02A8b/YlUOrnYjBTB8VO859z3m2+/GOougJcABurbDTrONpMFE/q3&#xa;nfknkfMJFBcbsR9MmqoJKZezGnygyaZWlI5vU2nOxAXi6lbiD3z0hvyCaGA=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="ssl-date" output="TLS randomness does not represent time"></script><script id="sslv2-drown" output="&#xa;"></script><script id="tls-alpn" output="&#xa;  http/1.1&#xa;  h2"><elem>http/1.1</elem>
+<elem>h2</elem>
+</script></port>
+<port protocol="tcp" portid="1969"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="lipsinc1" servicefp="SF-Port1969-TCP:V=7.80%T=SSL%I=7%D=8/25%Time=6A8C9615%P=i686-pc-windows-windows%r(GetRequest,794,&quot;HTTP/1\.1\x20200\x20OK\r\nPragma:\x20no-cache\r\nCache-Control:\x20no-cache,\x20no-store,\x20must-revalidate\r\nContent-Security-Policy:\x20default-src\x20&apos;none&apos;;\x20script-src\x20&apos;self&apos;;\x20connect-src\x20&apos;self&apos;;\x20child-src\x20&apos;self&apos;;\x20img-src\x20&apos;self&apos;\x20data:;\x20font-src\x20&apos;self&apos;\x20data:;\x20style-src\x20&apos;self&apos;\r\nAccess-Control-Allow-Methods:\x20GET,POST,OPTIONS\r\nAccess-Control-Allow-Headers:\x20ZAP-Header\r\nX-Frame-Options:\x20DENY\r\nX-XSS-Protection:\x201;\x20mode=block\r\nX-Content-Type-Options:\x20nosniff\r\nX-Clacks-Overhead:\x20GNU\x20Terry\x20Pratchett\r\nContent-Length:\x201420\r\nContent-Type:\x20text/html\r\n\r\n&lt;!DOCTYPE\x20html&gt;\n&lt;html\x20lang=\&quot;en\&quot;&gt;\n&lt;head&gt;\n\t&lt;title&gt;Welcome\x20to\x20the\x20HUD&lt;/title&gt;\n\t&lt;link\x20href=\&quot;tutorial\.css\&quot;\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20/&gt;\n\t&lt;script\x20src=\&quot;Tutorial\.js\&quot;&gt;&lt;/script&gt;\x20\n&lt;/head&gt;\n&lt;body&gt;\n&lt;div\x20class=\&quot;roundContainer\&quot;&gt;\n\t&lt;h1&gt;Welcome\x20to\x20the\x20HUD&lt;/H1&gt;\n\tThe\x20HUD\x20is\x20a\x20completely\x20new\x20way\x20to\x20interact\x20with\x20ZAP\.&lt;br&gt;\n\tIt\x20overlays\x20security\x20information\x20on\x20top\x20of\x20the\x20application\x20you\x20are\x20test&quot;)%r(HTTPOptions,794,&quot;HTTP/1\.1\x20200\x20OK\r\nPragma:\x20no-cache\r\nCache-Control:\x20no-cache,\x20no-store,\x20must-revalidate\r\nContent-Security-Policy:\x20default-src\x20&apos;none&apos;;\x20script-src\x20&apos;self&apos;;\x20connect-src\x20&apos;self&apos;;\x20child-src\x20&apos;self&apos;;\x20img-src\x20&apos;self&apos;\x20data:;\x20font-src\x20&apos;self&apos;\x20data:;\x20style-src\x20&apos;self&apos;\r\nAccess-Control-Allow-Methods:\x20GET,POST,OPTIONS\r\nAccess-Control-Allow-Headers:\x20ZAP-Header\r\nX-Frame-Options:\x20DENY\r\nX-XSS-Protection:\x201;\x20mode=block\r\nX-Content-Type-Options:\x20nosniff\r\nX-Clacks-Overhead:\x20GNU\x20Terry\x20Pratchett\r\nContent-Length:\x201420\r\nContent-Type:\x20text/html\r\n\r\n&lt;!DOCTYPE\x20html&gt;\n&lt;html\x20lang=\&quot;en\&quot;&gt;\n&lt;head&gt;\n\t&lt;title&gt;Welcome\x20to\x20the\x20HUD&lt;/title&gt;\n\t&lt;link\x20href=\&quot;tutorial\.css\&quot;\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20/&gt;\n\t&lt;script\x20src=\&quot;Tutorial\.js\&quot;&gt;&lt;/script&gt;\x20\n&lt;/head&gt;\n&lt;body&gt;\n&lt;div\x20class=\&quot;roundContainer\&quot;&gt;\n\t&lt;h1&gt;Welcome\x20to\x20the\x20HUD&lt;/H1&gt;\n\tThe\x20HUD\x20is\x20a\x20completely\x20new\x20way\x20to\x20interact\x20with\x20ZAP\.&lt;br&gt;\n\tIt\x20overlays\x20security\x20information\x20on\x20top\x20of\x20the\x20application\x20you\x20are\x20test&quot;);" tunnel="ssl" method="table" conf="3"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="fingerprint-strings" output="&#xa;  GetRequest, HTTPOptions: &#xa;    HTTP/1.1 200 OK&#xa;    Pragma: no-cache&#xa;    Cache-Control: no-cache, no-store, must-revalidate&#xa;    Content-Security-Policy: default-src &apos;none&apos;; script-src &apos;self&apos;; connect-src &apos;self&apos;; child-src &apos;self&apos;; img-src &apos;self&apos; data:; font-src &apos;self&apos; data:; style-src &apos;self&apos;&#xa;    Access-Control-Allow-Methods: GET,POST,OPTIONS&#xa;    Access-Control-Allow-Headers: ZAP-Header&#xa;    X-Frame-Options: DENY&#xa;    X-XSS-Protection: 1; mode=block&#xa;    X-Content-Type-Options: nosniff&#xa;    X-Clacks-Overhead: GNU Terry Pratchett&#xa;    Content-Length: 1420&#xa;    Content-Type: text/html&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;title&gt;Welcome to the HUD&lt;/title&gt;&#xa;    &lt;link href=&quot;tutorial.css&quot; rel=&quot;stylesheet&quot; type=&quot;text/css&quot; /&gt;&#xa;    &lt;script src=&quot;Tutorial.js&quot;&gt;&lt;/script&gt; &#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;div class=&quot;roundContainer&quot;&gt;&#xa;    &lt;h1&gt;Welcome to the HUD&lt;/H1&gt;&#xa;    completely new way to interact with ZAP.&lt;br&gt;&#xa;    overlays security information on top of the application you are test"><elem key="GetRequest, HTTPOptions">&#xa;    HTTP/1.1 200 OK&#xa;    Pragma: no-cache&#xa;    Cache-Control: no-cache, no-store, must-revalidate&#xa;    Content-Security-Policy: default-src &apos;none&apos;; script-src &apos;self&apos;; connect-src &apos;self&apos;; child-src &apos;self&apos;; img-src &apos;self&apos; data:; font-src &apos;self&apos; data:; style-src &apos;self&apos;&#xa;    Access-Control-Allow-Methods: GET,POST,OPTIONS&#xa;    Access-Control-Allow-Headers: ZAP-Header&#xa;    X-Frame-Options: DENY&#xa;    X-XSS-Protection: 1; mode=block&#xa;    X-Content-Type-Options: nosniff&#xa;    X-Clacks-Overhead: GNU Terry Pratchett&#xa;    Content-Length: 1420&#xa;    Content-Type: text/html&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;title&gt;Welcome to the HUD&lt;/title&gt;&#xa;    &lt;link href=&quot;tutorial.css&quot; rel=&quot;stylesheet&quot; type=&quot;text/css&quot; /&gt;&#xa;    &lt;script src=&quot;Tutorial.js&quot;&gt;&lt;/script&gt; &#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;div class=&quot;roundContainer&quot;&gt;&#xa;    &lt;h1&gt;Welcome to the HUD&lt;/H1&gt;&#xa;    completely new way to interact with ZAP.&lt;br&gt;&#xa;    overlays security information on top of the application you are test</elem>
+</script><script id="ssl-cert" output="Subject: commonName=localhost/organizationName=ZAP/countryName=xx&#xa;Subject Alternative Name: DNS:localhost&#xa;Not valid before: 2026-07-25T19:05:45&#xa;Not valid after:  2027-07-28T19:05:45"><table key="subject">
+<elem key="commonName">localhost</elem>
+<elem key="countryName">xx</elem>
+<elem key="organizationName">ZAP</elem>
+<elem key="organizationalUnitName">Zed Attack Proxy Project</elem>
+<elem key="emailAddress">zaproxy-develop@googlegroups.com</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">Zed Attack Proxy Root CA</elem>
+<elem key="countryName">xx</elem>
+<elem key="organizationName">ZAP Root CA</elem>
+<elem key="organizationalUnitName">ZAP Root CA</elem>
+<elem key="localityName">65f93c83f8fa8cf</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">BIGNUM: 05756170</elem>
+<elem key="exponent">BIGNUM: 057560A8</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="value">30:82:01:22:30:0D:06:09:2A:86:48:86:F7:0D:01:01:01:05:00:03:82:01:0F:00:30:82:01:0A:02:82:01:01:00:99:74:E6:14:9E:FD:12:6A:DA:BD:5E:63:B9:64:D1:54:94:01:93:F1:A6:66:3A:75:AC:3D:17:45:5C:33:8F:1D:56:2C:8C:FF:B3:EC:CC:B5:7E:82:0E:3A:F9:02:2C:C0:6A:9F:E1:09:93:99:02:59:17:3A:AF:93:FD:2D:28:F8:93:EA:5A:89:2D:F8:4E:41:43:BF:FE:82:AE:FE:A4:14:1A:5B:A4:40:1B:B6:28:E8:85:7B:61:9E:7E:11:D7:05:D4:1D:30:44:BA:8A:87:89:D4:E5:9A:E9:81:1B:5F:1A:E4:79:4A:85:83:6C:28:58:5C:6A:72:4F:46:92:07:EF:00:DF:66:F6:1B:29:3F:9B:DA:CE:89:57:F9:62:23:FF:7E:48:C7:A2:2B:5F:E4:4D:16:05:22:3A:D6:88:92:53:C4:64:BC:93:38:22:83:ED:44:FB:BC:2A:8A:9D:52:67:34:DF:80:AE:44:0C:80:6F:F2:53:26:07:16:44:F7:DB:CB:7E:F5:C7:68:3E:2C:22:36:06:3B:46:9A:D5:FB:64:CD:A9:C5:6F:D5:D1:BA:10:00:A0:5E:2C:02:B8:91:E1:C3:16:E1:9F:DA:C4:28:E0:3C:D3:C6:2F:C8:E7:39:7F:BA:22:AA:61:91:21:F0:A2:E5:0D:01:E7:3B:A3:4E:93:02:03:01:00:01</elem>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+</table>
+<table>
+<elem key="value">keyid:30:82:01:22:30:0D:06:09:2A:86:48:86:F7:0D:01:01:01:05:00:03:82:01:0F:00:30:82:01:0A:02:82:01:01:00:BB:6B:19:9C:19:61:A8:9D:35:D5:E6:71:DB:6F:03:EF:C7:6B:5B:3D:D0:80:C6:11:DD:5D:E8:99:30:BA:2D:83:13:48:8A:0F:FB:FE:48:04:45:80:69:C9:B2:88:9C:10:36:FC:F1:53:8C:41:9F:0B:5B:1F:E8:A1:97:89:D1:FB:0B:48:BE:4E:AA:DA:C3:59:4E:5E:69:95:97:39:00:11:9B:F5:27:BE:FB:9C:CE:C2:16:46:D4:CC:F9:C7:FF:86:6B:0C:6C:D3:84:4F:FC:4A:E9:E3:97:8A:E2:40:20:FB:EF:F5:9E:9E:B0:BB:82:E0:74:BD:22:BE:C2:25:A8:00:44:BE:C0:85:D6:94:21:C7:9F:37:20:39:FD:5A:3E:7A:81:59:2E:83:4A:A8:11:7B:A4:50:74:39:34:28:87:9A:89:23:8D:0D:0B:C5:76:A3:00:3A:DE:DC:1E:3A:DF:B6:67:6E:A2:08:DE:BC:4E:D8:F3:67:F6:FB:2D:5F:C8:3C:9E:41:D0:FD:5C:E6:F3:E3:C1:32:57:3F:EE:5D:E0:3D:28:42:09:BA:69:03:98:59:C1:C8:54:60:8B:1B:99:D4:21:5B:9E:B6:33:E1:89:39:8B:8D:01:F9:B4:D4:7B:E3:0B:82:44:64:6A:05:52:73:A6:76:17:9F:DB:67:B0:67:02:03:01:00:01&#xa;</elem>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+</table>
+<table>
+<elem key="value">CA:FALSE</elem>
+<elem key="name">X509v3 Basic Constraints</elem>
+</table>
+<table>
+<elem key="value">TLS Web Server Authentication</elem>
+<elem key="name">X509v3 Extended Key Usage</elem>
+</table>
+<table>
+<elem key="value">DNS:localhost</elem>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-07-25T19:05:45</elem>
+<elem key="notAfter">2027-07-28T19:05:45</elem>
+</table>
+<elem key="md5">3c8edd8c13640de722178a11fcbd78ae</elem>
+<elem key="sha1">95d4179752ac39fb0a6b26769ff797ed1e48ffe9</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIGKDCCBRCgAwIBAgIGBqpoE9ktMA0GCSqGSIb3DQEBCwUAMHYxITAfBgNVBAMM&#xa;GFplZCBBdHRhY2sgUHJveHkgUm9vdCBDQTEYMBYGA1UEBwwPNjVmOTNjODNmOGZh&#xa;OGNmMRQwEgYDVQQKDAtaQVAgUm9vdCBDQTEUMBIGA1UECwwLWkFQIFJvb3QgQ0Ex&#xa;CzAJBgNVBAYTAnh4MB4XDTI2MDcyNTE5MDU0NVoXDTI3MDcyODE5MDU0NVowgYMx&#xa;EjAQBgNVBAMMCWxvY2FsaG9zdDEhMB8GA1UECwwYWmVkIEF0dGFjayBQcm94eSBQ&#xa;cm9qZWN0MQwwCgYDVQQKDANaQVAxCzAJBgNVBAYTAnh4MS8wLQYJKoZIhvcNAQkB&#xa;FiB6YXByb3h5LWRldmVsb3BAZ29vZ2xlZ3JvdXBzLmNvbTCCASIwDQYJKoZIhvcN&#xa;AQEBBQADggEPADCCAQoCggEBAJl05hSe/RJq2r1eY7lk0VSUAZPxpmY6daw9F0Vc&#xa;M48dViyM/7PszLV+gg46+QIswGqf4QmTmQJZFzqvk/0tKPiT6lqJLfhOQUO//oKu&#xa;/qQUGlukQBu2KOiFe2GefhHXBdQdMES6ioeJ1OWa6YEbXxrkeUqFg2woWFxqck9G&#xa;kgfvAN9m9hspP5vazolX+WIj/35Ix6IrX+RNFgUiOtaIklPEZLyTOCKD7UT7vCqK&#xa;nVJnNN+ArkQMgG/yUyYHFkT328t+9cdoPiwiNgY7RprV+2TNqcVv1dG6EACgXiwC&#xa;uJHhwxbhn9rEKOA808YvyOc5f7oiqmGRIfCi5Q0B5zujTpMCAwEAAaOCAqwwggKo&#xa;MIIBMwYDVR0OBIIBKgSCASYwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB&#xa;AQCZdOYUnv0Satq9XmO5ZNFUlAGT8aZmOnWsPRdFXDOPHVYsjP+z7My1foIOOvkC&#xa;LMBqn+EJk5kCWRc6r5P9LSj4k+paiS34TkFDv/6Crv6kFBpbpEAbtijohXthnn4R&#xa;1wXUHTBEuoqHidTlmumBG18a5HlKhYNsKFhcanJPRpIH7wDfZvYbKT+b2s6JV/li&#xa;I/9+SMeiK1/kTRYFIjrWiJJTxGS8kzgig+1E+7wqip1SZzTfgK5EDIBv8lMmBxZE&#xa;99vLfvXHaD4sIjYGO0aa1ftkzanFb9XRuhAAoF4sAriR4cMW4Z/axCjgPNPGL8jn&#xa;OX+6IqphkSHwouUNAec7o06TAgMBAAEwggE3BgNVHSMEggEuMIIBKoCCASYwggEi&#xa;MA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC7axmcGWGonTXV5nHbbwPvx2tb&#xa;PdCAxhHdXeiZMLotgxNIig/7/kgERYBpybKInBA2/PFTjEGfC1sf6KGXidH7C0i+&#xa;Tqraw1lOXmmVlzkAEZv1J777nM7CFkbUzPnH/4ZrDGzThE/8Sunjl4riQCD77/We&#xa;nrC7guB0vSK+wiWoAES+wIXWlCHHnzcgOf1aPnqBWS6DSqgRe6RQdDk0KIeaiSON&#xa;DQvFdqMAOt7cHjrftmduogjevE7Y82f2+y1fyDyeQdD9XObz48EyVz/uXeA9KEIJ&#xa;umkDmFnByFRgixuZ1CFbnrYz4Yk5i40B+bTUe+MLgkRkagVSc6Z2F5/bZ7BnAgMB&#xa;AAEwCQYDVR0TBAIwADATBgNVHSUEDDAKBggrBgEFBQcDATAUBgNVHREEDTALggls&#xa;b2NhbGhvc3QwDQYJKoZIhvcNAQELBQADggEBAKqMzMkofjOH7nhUvrxTwCAsJ4vK&#xa;JqQLr0+ExdCLX21aIuPzsmw6CWbSra+hdKPOzPdkd7UiMIwIXFrpn1X36IsFHrfS&#xa;lov9/yCePDdH72uE7v4fMszNlJ4ecS0zx1AA7LcZtiBihUbbB9iO4G/DXdx3AXjY&#xa;Xc/BQOoLjPFfnrLx/5FDhOtUoBq/U5dzMfcgyFul4DioAeRFeKwU//6LjYoiOAgt&#xa;PHAkTDt5rfK02A8b/YlUOrnYjBTB8VO859z3m2+/GOougJcABurbDTrONpMFE/q3&#xa;nfknkfMJFBcbsR9MmqoJKZezGnygyaZWlI5vU2nOxAXi6lbiD3z0hvyCaGA=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="ssl-date" output="TLS randomness does not represent time"></script><script id="sslv2-drown" output="&#xa;"></script><script id="tls-alpn" output="&#xa;  http/1.1&#xa;  h2"><elem>http/1.1</elem>
+<elem>h2</elem>
+</script></port>
+<port protocol="tcp" portid="3000"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="ppp" servicefp="SF-Port3000-TCP:V=7.80%I=7%D=8/25%Time=6A8C95F8%P=i686-pc-windows-windows%r(GetRequest,2760,&quot;HTTP/1\.1\x20200\x20OK\r\nAccess-Control-Allow-Origin:\x20\*\r\nX-Content-Type-Options:\x20nosniff\r\nX-Frame-Options:\x20SAMEORIGIN\r\nFeature-Policy:\x20payment\x20&apos;self&apos;\r\nX-Recruiting:\x20/#/jobs\r\nAccept-Ranges:\x20bytes\r\nCache-Control:\x20public,\x20max-age=0\r\nLast-Modified:\x20Mon,\x2024\x20Aug\x202026\x2018:15:59\x20GMT\r\nETag:\x20W/\&quot;25a9-1a034fc86e3\&quot;\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r\nContent-Length:\x209641\r\nVary:\x20Accept-Encoding\r\nDate:\x20Mon,\x2024\x20Aug\x202026\x2019:05:28\x20GMT\r\nConnection:\x20close\r\n\r\n&lt;!-&#45;\r\n\x20\x20~\x20Copyright\x20\(c\)\x202014-2026\x20Bjoern\x20Kimminich\x20&amp;\x20the\x20OWASP\x20Juice\x20Shop\x20contributors\.\r\n\x20\x20~\x20SPDX-License-Identifier:\x20MIT\r\n\x20\x20-&#45;&gt;\r\n\r\n&lt;!doctype\x20html&gt;\r\n&lt;html\x20lang=\&quot;en\&quot;\x20data-beasties-container&gt;\r\n&lt;head&gt;\r\n\x20\x20&lt;meta\x20charset=\&quot;utf-8\&quot;&gt;\r\n\x20\x20&lt;title&gt;OWASP\x20Juice\x20Shop&lt;/title&gt;\r\n\x20\x20&lt;meta\x20name=\&quot;description\&quot;\x20content=\&quot;Probably\x20the\x20most\x20modern\x20and\x20sophisticated\x20insecure\x20web\x20application\&quot;&gt;\r\n\x20\x20&lt;meta\x20name=\&quot;viewport\&quot;\x20content=\&quot;width=device-width,\x20initial-scale=1\&quot;&gt;\r\n\x20\x20&lt;link\x20rel=\&quot;preconnec&quot;)%r(Help,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;)%r(NCP,2F,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n&quot;)%r(HTTPOptions,EA,&quot;HTTP/1\.1\x20204\x20No\x20Content\r\nAccess-Control-Allow-Origin:\x20\*\r\nAccess-Control-Allow-Methods:\x20GET,HEAD,PUT,PATCH,POST,DELETE\r\nVary:\x20Access-Control-Request-Headers\r\nContent-Length:\x200\r\nDate:\x20Mon,\x2024\x20Aug\x202026\x2019:05:29\x20GMT\r\nConnection:\x20close\r\n\r\n&quot;)%r(RTSPRequest,EA,&quot;HTTP/1\.1\x20204\x20No\x20Content\r\nAccess-Control-Allow-Origin:\x20\*\r\nAccess-Control-Allow-Methods:\x20GET,HEAD,PUT,PATCH,POST,DELETE\r\nVary:\x20Access-Control-Request-Headers\r\nContent-Length:\x200\r\nDate:\x20Mon,\x2024\x20Aug\x202026\x2019:05:29\x20GMT\r\nConnection:\x20close\r\n\r\n&quot;);" method="table" conf="3"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="fingerprint-strings" output="&#xa;  GetRequest: &#xa;    HTTP/1.1 200 OK&#xa;    Access-Control-Allow-Origin: *&#xa;    X-Content-Type-Options: nosniff&#xa;    X-Frame-Options: SAMEORIGIN&#xa;    Feature-Policy: payment &apos;self&apos;&#xa;    X-Recruiting: /#/jobs&#xa;    Accept-Ranges: bytes&#xa;    Cache-Control: public, max-age=0&#xa;    Last-Modified: Mon, 24 Aug 2026 18:15:59 GMT&#xa;    ETag: W/&quot;25a9-1a034fc86e3&quot;&#xa;    Content-Type: text/html; charset=UTF-8&#xa;    Content-Length: 9641&#xa;    Vary: Accept-Encoding&#xa;    Date: Mon, 24 Aug 2026 19:05:28 GMT&#xa;    Connection: close&#xa;    &lt;!-&#45;&#xa;    Copyright (c) 2014-2026 Bjoern Kimminich &amp; the OWASP Juice Shop contributors.&#xa;    SPDX-License-Identifier: MIT&#xa;    &lt;!doctype html&gt;&#xa;    &lt;html lang=&quot;en&quot; data-beasties-container&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;utf-8&quot;&gt;&#xa;    &lt;title&gt;OWASP Juice Shop&lt;/title&gt;&#xa;    &lt;meta name=&quot;description&quot; content=&quot;Probably the most modern and sophisticated insecure web application&quot;&gt;&#xa;    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&#xa;    &lt;link rel=&quot;preconnec&#xa;  HTTPOptions, RTSPRequest: &#xa;    HTTP/1.1 204 No Content&#xa;    Access-Control-Allow-Origin: *&#xa;    Access-Control-Allow-Methods: GET,HEAD,PUT,PATCH,POST,DELETE&#xa;    Vary: Access-Control-Request-Headers&#xa;    Content-Length: 0&#xa;    Date: Mon, 24 Aug 2026 19:05:29 GMT&#xa;    Connection: close&#xa;  Help, NCP: &#xa;    HTTP/1.1 400 Bad Request&#xa;    Connection: close"><elem key="GetRequest">&#xa;    HTTP/1.1 200 OK&#xa;    Access-Control-Allow-Origin: *&#xa;    X-Content-Type-Options: nosniff&#xa;    X-Frame-Options: SAMEORIGIN&#xa;    Feature-Policy: payment &apos;self&apos;&#xa;    X-Recruiting: /#/jobs&#xa;    Accept-Ranges: bytes&#xa;    Cache-Control: public, max-age=0&#xa;    Last-Modified: Mon, 24 Aug 2026 18:15:59 GMT&#xa;    ETag: W/&quot;25a9-1a034fc86e3&quot;&#xa;    Content-Type: text/html; charset=UTF-8&#xa;    Content-Length: 9641&#xa;    Vary: Accept-Encoding&#xa;    Date: Mon, 24 Aug 2026 19:05:28 GMT&#xa;    Connection: close&#xa;    &lt;!-&#45;&#xa;    Copyright (c) 2014-2026 Bjoern Kimminich &amp; the OWASP Juice Shop contributors.&#xa;    SPDX-License-Identifier: MIT&#xa;    &lt;!doctype html&gt;&#xa;    &lt;html lang=&quot;en&quot; data-beasties-container&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;utf-8&quot;&gt;&#xa;    &lt;title&gt;OWASP Juice Shop&lt;/title&gt;&#xa;    &lt;meta name=&quot;description&quot; content=&quot;Probably the most modern and sophisticated insecure web application&quot;&gt;&#xa;    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&#xa;    &lt;link rel=&quot;preconnec</elem>
+<elem key="HTTPOptions, RTSPRequest">&#xa;    HTTP/1.1 204 No Content&#xa;    Access-Control-Allow-Origin: *&#xa;    Access-Control-Allow-Methods: GET,HEAD,PUT,PATCH,POST,DELETE&#xa;    Vary: Access-Control-Request-Headers&#xa;    Content-Length: 0&#xa;    Date: Mon, 24 Aug 2026 19:05:29 GMT&#xa;    Connection: close</elem>
+<elem key="Help, NCP">&#xa;    HTTP/1.1 400 Bad Request&#xa;    Connection: close</elem>
+</script></port>
+<port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="mysql" servicefp="SF-Port3306-TCP:V=7.80%I=7%D=8/25%Time=6A8C95F3%P=i686-pc-windows-windows%r(NULL,4D,&quot;I\0\0\0\n9\.3\.0\0\t\0\0\0\x06`\x0bRu\x04HS\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0\r\x13I\x14\x19nHli\\\x7f\x1a\0caching_sha2_password\0&quot;)%r(GenericLines,72,&quot;I\0\0\0\n9\.3\.0\0\t\0\0\0\x06`\x0bRu\x04HS\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0\r\x13I\x14\x19nHli\\\x7f\x1a\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;)%r(GetRequest,72,&quot;I\0\0\0\n9\.3\.0\0\n\0\0\0\x0bJ5:WosA\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\x000HR&amp;n\x03oA\x20X\n\x1d\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;)%r(HTTPOptions,72,&quot;I\0\0\0\n9\.3\.0\0\x0b\0\0\0\x06\x1ck\x01l\x12p_\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0\x01\?`p\r\x18_a5\x01O6\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;)%r(RTSPRequest,72,&quot;I\0\0\0\n9\.3\.0\0\x0c\0\0\0hOz\x12Yi/N\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0E4J`Fl,\x15}\x10\ny\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;)%r(RPCCheck,72,&quot;I\0\0\0\n9\.3\.0\0\r\0\0\0i\x140n\]V\r,\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0@}Rscjy2pJ\x12!\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;)%r(DNSVersionBindReqTCP,72,&quot;I\0\0\0\n9\.3\.0\0\x0e\0\0\0\x07j%\x04D=C\^\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0j-\x7fLbMW#7\x17Qz\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;)%r(DNSStatusRequestTCP,72,&quot;I\0\0\0\n9\.3\.0\0\x0f\0\0\0;-c\t\x04\&quot;\x1e\x01\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0V\x01Kufl\x1b\x07\x16~Ix\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;)%r(Help,72,&quot;I\0\0\0\n9\.3\.0\0\x10\0\0\0z\x14\x0f\+,\x0c\x100\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0\x17L\x03~\.\x13A9,\tt\.\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;)%r(SSLSessionReq,72,&quot;I\0\0\0\n9\.3\.0\0\x11\0\0\x009Ijyt\x0cF\\\0\xff\xff\xff\x02\0\xff\xdf\x15\0\0\0\0\0\0\0\0\0\0&gt;c\x14#v\x0euQ\+\x02}\|\0caching_sha2_password\0!\0\0\x01\xff\x84\x04#08S01Got\x20packets\x20out\x20of\x20order&quot;);" method="table" conf="3"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="fingerprint-strings" output="&#xa;  DNSStatusRequestTCP: &#xa;    9.3.0&#xa;    Kufl&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order&#xa;  DNSVersionBindReqTCP: &#xa;    9.3.0&#xa;    D=C^&#xa;    LbMW#7&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order&#xa;  GenericLines: &#xa;    9.3.0&#xa;    nHli\x7f&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order&#xa;  GetRequest: &#xa;    9.3.0&#xa;    J5:WosA&#xa;    0HR&amp;n&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order&#xa;  HTTPOptions, Help: &#xa;    9.3.0&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order&#xa;  NULL: &#xa;    9.3.0&#xa;    nHli\x7f&#xa;    caching_sha2_password&#xa;  RPCCheck: &#xa;    9.3.0&#xa;    0n]V&#xa;    @}Rscjy2pJ&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order&#xa;  RTSPRequest: &#xa;    9.3.0&#xa;    Yi/N&#xa;    E4J`Fl,&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order&#xa;  SSLSessionReq: &#xa;    9.3.0&#xa;    9Ijyt&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order"><elem key="DNSStatusRequestTCP">&#xa;    9.3.0&#xa;    Kufl&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order</elem>
+<elem key="DNSVersionBindReqTCP">&#xa;    9.3.0&#xa;    D=C^&#xa;    LbMW#7&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order</elem>
+<elem key="GenericLines">&#xa;    9.3.0&#xa;    nHli\x7f&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order</elem>
+<elem key="GetRequest">&#xa;    9.3.0&#xa;    J5:WosA&#xa;    0HR&amp;n&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order</elem>
+<elem key="HTTPOptions, Help">&#xa;    9.3.0&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order</elem>
+<elem key="NULL">&#xa;    9.3.0&#xa;    nHli\x7f&#xa;    caching_sha2_password</elem>
+<elem key="RPCCheck">&#xa;    9.3.0&#xa;    0n]V&#xa;    @}Rscjy2pJ&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order</elem>
+<elem key="RTSPRequest">&#xa;    9.3.0&#xa;    Yi/N&#xa;    E4J`Fl,&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order</elem>
+<elem key="SSLSessionReq">&#xa;    9.3.0&#xa;    9Ijyt&#xa;    caching_sha2_password&#xa;    #08S01Got packets out of order</elem>
+</script><script id="mysql-info" output="&#xa;  Protocol: 10&#xa;  Version: 9.3.0&#xa;  Thread ID: 52&#xa;  Capabilities flags: 65535&#xa;  Some Capabilities: IgnoreSigpipes, Support41Auth, FoundRows, LongPassword, Speaks41ProtocolOld, SupportsTransactions, LongColumnFlag, ODBCClient, SupportsCompression, SwitchToSSLAfterHandshake, InteractiveClient, ConnectWithDatabase, Speaks41ProtocolNew, IgnoreSpaceBeforeParenthesis, DontAllowDatabaseTableColumn, SupportsLoadDataLocal, SupportsMultipleResults, SupportsAuthPlugins, SupportsMultipleStatments&#xa;  Status: Autocommit&#xa;  Salt: _U5&amp;}?\x7FF8a\x04k+\x06AcVI\x14\x13&#xa;  Auth Plugin Name: caching_sha2_password"><elem key="Protocol">10</elem>
+<elem key="Version">9.3.0</elem>
+<elem key="Thread ID">52</elem>
+<elem key="Capabilities flags">65535</elem>
+<table key="Some Capabilities">
+<elem>IgnoreSigpipes</elem>
+<elem>Support41Auth</elem>
+<elem>FoundRows</elem>
+<elem>LongPassword</elem>
+<elem>Speaks41ProtocolOld</elem>
+<elem>SupportsTransactions</elem>
+<elem>LongColumnFlag</elem>
+<elem>ODBCClient</elem>
+<elem>SupportsCompression</elem>
+<elem>SwitchToSSLAfterHandshake</elem>
+<elem>InteractiveClient</elem>
+<elem>ConnectWithDatabase</elem>
+<elem>Speaks41ProtocolNew</elem>
+<elem>IgnoreSpaceBeforeParenthesis</elem>
+<elem>DontAllowDatabaseTableColumn</elem>
+<elem>SupportsLoadDataLocal</elem>
+<elem>SupportsMultipleResults</elem>
+<elem>SupportsAuthPlugins</elem>
+<elem>SupportsMultipleStatments</elem>
+</table>
+<elem key="Status">Autocommit</elem>
+<elem key="Salt">_U5&amp;}?\x7FF8a\x04k+\x06AcVI\x14\x13</elem>
+<elem key="Auth Plugin Name">caching_sha2_password</elem>
+</script><script id="mysql-vuln-cve2012-2122" output="ERROR: Script execution failed (use -d to debug)"/></port>
+<port protocol="tcp" portid="5040"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="unknown" method="table" conf="3"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/></port>
+<port protocol="tcp" portid="5432"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="tcpwrapped" method="probed" conf="8"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="rsa-vuln-roca" output="ERROR: Script execution failed (use -d to debug)"/><script id="ssl-ccs-injection" output="ERROR: Script execution failed (use -d to debug)"/><script id="ssl-cert" output="ERROR: Script execution failed (use -d to debug)"/><script id="ssl-date" output="ERROR: Script execution failed (use -d to debug)"/><script id="ssl-dh-params" output="ERROR: Script execution failed (use -d to debug)"/><script id="ssl-heartbleed" output="ERROR: Script execution failed (use -d to debug)"/><script id="ssl-poodle" output="ERROR: Script execution failed (use -d to debug)"/><script id="sslv2" output="ERROR: Script execution failed (use -d to debug)"/><script id="sslv2-drown" output="ERROR: Script execution failed (use -d to debug)"/><script id="tls-alpn" output="ERROR: Script execution failed (use -d to debug)"/><script id="tls-nextprotoneg" output="ERROR: Script execution failed (use -d to debug)"/><script id="tls-ticketbleed" output="ERROR: Script execution failed (use -d to debug)"/></port>
+<port protocol="tcp" portid="6432"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="pgbouncer" servicefp="SF-Port6432-TCP:V=7.80%I=7%D=8/25%Time=6A8C960C%P=i686-pc-windows-windows%r(DNSVersionBindReqTCP,3B,&quot;E\0\0\0:SFATAL\0C08P01\0Mbad\x20packet\x20header:\x20&apos;001e000601000001&apos;\0\0&quot;)%r(DNSStatusRequestTCP,3B,&quot;E\0\0\0:SFATAL\0C08P01\0Mbad\x20packet\x20header:\x20&apos;000c000010000000&apos;\0\0&quot;)%r(Kerberos,3B,&quot;E\0\0\0:SFATAL\0C08P01\0Mbad\x20packet\x20header:\x20&apos;000000716a816e30&apos;\0\0&quot;)%r(SMBProgNeg,3B,&quot;E\0\0\0:SFATAL\0C08P01\0Mbad\x20packet\x20header:\x20&apos;000000a4ff534d42&apos;\0\0&quot;)%r(LDAPSearchReq,3B,&quot;E\0\0\0:SFATAL\0C08P01\0Mbad\x20packet\x20header:\x20&apos;30840000002d0201&apos;\0\0&quot;)%r(oracle-tns,3B,&quot;E\0\0\0:SFATAL\0C08P01\0Mbad\x20packet\x20header:\x20&apos;005a000001000000&apos;\0\0&quot;)%r(afp,3B,&quot;E\0\0\0:SFATAL\0C08P01\0Mbad\x20packet\x20header:\x20&apos;0003000100000000&apos;\0\0&quot;);" method="table" conf="3"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="fingerprint-strings" output="&#xa;  DNSStatusRequestTCP: &#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;000c000010000000&apos;&#xa;  DNSVersionBindReqTCP: &#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;001e000601000001&apos;&#xa;  Kerberos: &#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;000000716a816e30&apos;&#xa;  LDAPSearchReq: &#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;30840000002d0201&apos;&#xa;  SMBProgNeg: &#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;000000a4ff534d42&apos;&#xa;  afp: &#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;0003000100000000&apos;&#xa;  oracle-tns: &#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;005a000001000000&apos;"><elem key="DNSStatusRequestTCP">&#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;000c000010000000&apos;</elem>
+<elem key="DNSVersionBindReqTCP">&#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;001e000601000001&apos;</elem>
+<elem key="Kerberos">&#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;000000716a816e30&apos;</elem>
+<elem key="LDAPSearchReq">&#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;30840000002d0201&apos;</elem>
+<elem key="SMBProgNeg">&#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;000000a4ff534d42&apos;</elem>
+<elem key="afp">&#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;0003000100000000&apos;</elem>
+<elem key="oracle-tns">&#xa;    :SFATAL&#xa;    C08P01&#xa;    Mbad packet header: &apos;005a000001000000&apos;</elem>
+</script></port>
+<port protocol="tcp" portid="7680"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="pando-pub" method="table" conf="3"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/></port>
+<port protocol="tcp" portid="8000"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="http-alt" product="uvicorn" servicefp="SF-Port8000-TCP:V=7.80%I=7%D=8/25%Time=6A8C95F8%P=i686-pc-windows-windows%r(GetRequest,5183,&quot;HTTP/1\.1\x20200\x20OK\r\ndate:\x20Mon,\x2024\x20Aug\x202026\x2019:05:28\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20text/html;\x20charset=utf-8\r\naccept-ranges:\x20bytes\r\ncontent-length:\x2020596\r\nlast-modified:\x20Mon,\x2024\x20Aug\x202026\x2018:29:18\x20GMT\r\netag:\x20\&quot;aca07b76bf10621c19396dd96d4ec3d1\&quot;\r\ncache-control:\x20no-cache\r\n\r\n&lt;!DOCTYPE\x20html&gt;\n&lt;html\x20lang=\&quot;en\&quot;&gt;\n&lt;head&gt;\n&lt;meta\x20charset=\&quot;UTF-8\&quot;&gt;\n&lt;meta\x20name=\&quot;viewport\&quot;\x20content=\&quot;width=device-width,\x20initial-scale=1\.0\&quot;&gt;\n&lt;title&gt;RiskLens\x20\xe2\x80\x94\x20Risk\x20Prioritization\x20&amp;amp;\x20Deduplication&lt;/title&gt;\n&lt;link\x20rel=\&quot;icon\&quot;\x20href=\&quot;data:image/svg\+xml,%3Csvg\x20xmlns=&apos;http://www\.w3\.org/2000/svg&apos;\x20viewBox=&apos;0\x200\x20100\x20100&apos;%3E%3Ctext\x20y=&apos;\.9em&apos;\x20font-size=&apos;90&apos;%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E\&quot;&gt;\n&lt;link\x20rel=\&quot;stylesheet\&quot;\x20href=\&quot;styles\.css\?v=2\&quot;&gt;\n&lt;/head&gt;\n&lt;body&gt;\n\n&lt;div\x20class=\&quot;bg-grid\&quot;&gt;&lt;/div&gt;\n&lt;div\x20class=\&quot;bg-glow\x20bg-glow-1\&quot;&gt;&lt;/div&gt;\n&lt;div\x20class=\&quot;bg-glow\x20bg-glow-2\&quot;&gt;&lt;/div&gt;\n\n&lt;div\x20id=\&quot;toastStack\&quot;\x20class=\&quot;toast-stack\&quot;&gt;&lt;/div&gt;\n\n&lt;!-&#45;\x20============\x20LOGIN\x20&quot;)%r(X11Probe,C0,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Mon,\x2024\x20Aug\x202026\x2019:05:28\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20text/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x20close\r\n\r\nInvalid\x20HTTP\x20request\x20received\.&quot;)%r(FourOhFourRequest,9A,&quot;HTTP/1\.1\x20404\x20Not\x20Found\r\ndate:\x20Mon,\x2024\x20Aug\x202026\x2019:05:28\x20GMT\r\nserver:\x20uvicorn\r\ncontent-length:\x2022\r\ncontent-type:\x20application/json\r\n\r\n{\&quot;detail\&quot;:\&quot;Not\x20Found\&quot;}&quot;)%r(Socks5,C0,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Mon,\x2024\x20Aug\x202026\x2019:05:28\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20text/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x20close\r\n\r\nInvalid\x20HTTP\x20request\x20received\.&quot;)%r(Socks4,C0,&quot;HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Mon,\x2024\x20Aug\x202026\x2019:05:28\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20text/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x20close\r\n\r\nInvalid\x20HTTP\x20request\x20received\.&quot;);" method="probed" conf="10"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="fingerprint-strings" output="&#xa;  FourOhFourRequest: &#xa;    HTTP/1.1 404 Not Found&#xa;    date: Mon, 24 Aug 2026 19:05:28 GMT&#xa;    server: uvicorn&#xa;    content-length: 22&#xa;    content-type: application/json&#xa;    {&quot;detail&quot;:&quot;Not Found&quot;}&#xa;  GetRequest: &#xa;    HTTP/1.1 200 OK&#xa;    date: Mon, 24 Aug 2026 19:05:28 GMT&#xa;    server: uvicorn&#xa;    content-type: text/html; charset=utf-8&#xa;    accept-ranges: bytes&#xa;    content-length: 20596&#xa;    last-modified: Mon, 24 Aug 2026 18:29:18 GMT&#xa;    etag: &quot;aca07b76bf10621c19396dd96d4ec3d1&quot;&#xa;    cache-control: no-cache&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot;&gt;&#xa;    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;&#xa;    &lt;title&gt;RiskLens &#xa;    Risk Prioritization &amp;amp; Deduplication&lt;/title&gt;&#xa;    &lt;link rel=&quot;icon&quot; href=&quot;data:image/svg+xml,%3Csvg xmlns=&apos;http://www.w3.org/2000/svg&apos; viewBox=&apos;0 0 100 100&apos;%3E%3Ctext y=&apos;.9em&apos; font-size=&apos;90&apos;%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E&quot;&gt;&#xa;    &lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css?v=2&quot;&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;div class=&quot;bg-grid&quot;&gt;&lt;/div&gt;&#xa;    &lt;div class=&quot;bg-glow bg-glow-1&quot;&gt;&lt;/div&gt;&#xa;    &lt;div class=&quot;bg-glow bg-glow-2&quot;&gt;&lt;/div&gt;&#xa;    &lt;div id=&quot;toastStack&quot; class=&quot;toast-stack&quot;&gt;&lt;/div&gt;&#xa;    &lt;!-&#45; ============ LOGIN&#xa;  Socks4, Socks5, X11Probe: &#xa;    HTTP/1.1 400 Bad Request&#xa;    date: Mon, 24 Aug 2026 19:05:28 GMT&#xa;    server: uvicorn&#xa;    content-type: text/plain; charset=utf-8&#xa;    content-length: 30&#xa;    connection: close&#xa;    Invalid HTTP request received."><elem key="FourOhFourRequest">&#xa;    HTTP/1.1 404 Not Found&#xa;    date: Mon, 24 Aug 2026 19:05:28 GMT&#xa;    server: uvicorn&#xa;    content-length: 22&#xa;    content-type: application/json&#xa;    {&quot;detail&quot;:&quot;Not Found&quot;}</elem>
+<elem key="GetRequest">&#xa;    HTTP/1.1 200 OK&#xa;    date: Mon, 24 Aug 2026 19:05:28 GMT&#xa;    server: uvicorn&#xa;    content-type: text/html; charset=utf-8&#xa;    accept-ranges: bytes&#xa;    content-length: 20596&#xa;    last-modified: Mon, 24 Aug 2026 18:29:18 GMT&#xa;    etag: &quot;aca07b76bf10621c19396dd96d4ec3d1&quot;&#xa;    cache-control: no-cache&#xa;    &lt;!DOCTYPE html&gt;&#xa;    &lt;html lang=&quot;en&quot;&gt;&#xa;    &lt;head&gt;&#xa;    &lt;meta charset=&quot;UTF-8&quot;&gt;&#xa;    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;&#xa;    &lt;title&gt;RiskLens &#xa;    Risk Prioritization &amp;amp; Deduplication&lt;/title&gt;&#xa;    &lt;link rel=&quot;icon&quot; href=&quot;data:image/svg+xml,%3Csvg xmlns=&apos;http://www.w3.org/2000/svg&apos; viewBox=&apos;0 0 100 100&apos;%3E%3Ctext y=&apos;.9em&apos; font-size=&apos;90&apos;%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E&quot;&gt;&#xa;    &lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css?v=2&quot;&gt;&#xa;    &lt;/head&gt;&#xa;    &lt;body&gt;&#xa;    &lt;div class=&quot;bg-grid&quot;&gt;&lt;/div&gt;&#xa;    &lt;div class=&quot;bg-glow bg-glow-1&quot;&gt;&lt;/div&gt;&#xa;    &lt;div class=&quot;bg-glow bg-glow-2&quot;&gt;&lt;/div&gt;&#xa;    &lt;div id=&quot;toastStack&quot; class=&quot;toast-stack&quot;&gt;&lt;/div&gt;&#xa;    &lt;!-&#45; ============ LOGIN</elem>
+<elem key="Socks4, Socks5, X11Probe">&#xa;    HTTP/1.1 400 Bad Request&#xa;    date: Mon, 24 Aug 2026 19:05:28 GMT&#xa;    server: uvicorn&#xa;    content-type: text/plain; charset=utf-8&#xa;    content-length: 30&#xa;    connection: close&#xa;    Invalid HTTP request received.</elem>
+</script><script id="http-cors" output="HEAD GET POST PUT DELETE OPTIONS PATCH"/><script id="http-server-header" output="uvicorn"><elem>uvicorn</elem>
+</script><script id="http-slowloris-check" output="&#xa;  VULNERABLE:&#xa;  Slowloris DOS attack&#xa;    State: LIKELY VULNERABLE&#xa;    IDs:  CVE:CVE-2007-6750&#xa;      Slowloris tries to keep many connections to the target web server open and hold&#xa;      them open as long as possible.  It accomplishes this by opening connections to&#xa;      the target web server and sending a partial request. By doing so, it starves&#xa;      the http server&apos;s resources causing Denial Of Service.&#xa;      &#xa;    Disclosure date: 2009-09-17&#xa;    References:&#xa;      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750&#xa;      http://ha.ckers.org/slowloris/&#xa;"><table key="CVE-2007-6750">
+<elem key="title">Slowloris DOS attack</elem>
+<elem key="state">LIKELY VULNERABLE</elem>
+<table key="ids">
+<elem>CVE:CVE-2007-6750</elem>
+</table>
+<table key="description">
+<elem>Slowloris tries to keep many connections to the target web server open and hold&#xa;them open as long as possible.  It accomplishes this by opening connections to&#xa;the target web server and sending a partial request. By doing so, it starves&#xa;the http server&apos;s resources causing Denial Of Service.&#xa;</elem>
+</table>
+<table key="dates">
+<table key="disclosure">
+<elem key="year">2009</elem>
+<elem key="day">17</elem>
+<elem key="month">09</elem>
+</table>
+</table>
+<elem key="disclosure">2009-09-17</elem>
+<table key="exploit_results">
+</table>
+<table key="refs">
+<elem>https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750</elem>
+<elem>http://ha.ckers.org/slowloris/</elem>
+</table>
+</table>
+</script><script id="http-title" output="RiskLens \xE2\x80\x94 Risk Prioritization &amp;amp; Deduplication"><elem key="title">RiskLens \xE2\x80\x94 Risk Prioritization &amp;amp; Deduplication</elem>
+</script><script id="http-vuln-cve2011-3192" output="&#xa;  VULNERABLE:&#xa;  Apache byterange filter DoS&#xa;    State: VULNERABLE&#xa;    IDs:  BID:49303  CVE:CVE-2011-3192&#xa;      The Apache web server is vulnerable to a denial of service attack when numerous&#xa;      overlapping byte ranges are requested.&#xa;    Disclosure date: 2011-08-19&#xa;    References:&#xa;      https://seclists.org/fulldisclosure/2011/Aug/175&#xa;      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-3192&#xa;      https://www.tenable.com/plugins/nessus/55976&#xa;      https://www.securityfocus.com/bid/49303&#xa;"><table key="CVE-2011-3192">
+<elem key="title">Apache byterange filter DoS</elem>
+<elem key="state">VULNERABLE</elem>
+<table key="ids">
+<elem>BID:49303</elem>
+<elem>CVE:CVE-2011-3192</elem>
+</table>
+<table key="description">
+<elem>The Apache web server is vulnerable to a denial of service attack when numerous&#xa;overlapping byte ranges are requested.</elem>
+</table>
+<table key="dates">
+<table key="disclosure">
+<elem key="year">2011</elem>
+<elem key="day">19</elem>
+<elem key="month">08</elem>
+</table>
+</table>
+<elem key="disclosure">2011-08-19</elem>
+<table key="refs">
+<elem>https://seclists.org/fulldisclosure/2011/Aug/175</elem>
+<elem>https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-3192</elem>
+<elem>https://www.tenable.com/plugins/nessus/55976</elem>
+<elem>https://www.securityfocus.com/bid/49303</elem>
+</table>
+</table>
+</script></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="http" product="Apache httpd" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-csrf" output="Couldn&apos;t find any CSRF vulnerabilities."/><script id="http-dombased-xss" output="Couldn&apos;t find any DOM based XSS."/><script id="http-methods" output="&#xa;  Potentially risky methods: TRACE"><table key="Potentially risky methods">
+<elem>TRACE</elem>
+</table>
+</script><script id="http-open-proxy" output="Proxy might be redirecting requests"/><script id="http-server-header" output="Apache"><elem>Apache</elem>
+</script><script id="http-stored-xss" output="Couldn&apos;t find any stored XSS vulnerabilities."/><script id="http-title" output="Site doesn&apos;t have a title (text/html)."></script><script id="http-trace" output="TRACE is enabled"/></port>
+<port protocol="tcp" portid="8091"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="http-proxy" extrainfo="bad gateway" servicefp="SF-Port8091-TCP:V=7.80%T=SSL%I=7%D=8/25%Time=6A8C9616%P=i686-pc-windows-windows%r(HTTPOptions,13E,&quot;HTTP/1\.1\x20502\x20Bad\x20Gateway\r\ncontent-type:\x20text/plain;\x20charset=UTF-8\r\ncontent-length:\x20228\r\n\r\nAn\x20exception\x20occurred\x20while\x20attempting\x20to\x20connect\x20to:\x20https://null/\nThe\x20exception\x20was:\x20\nnull\nThe\x20following\x20document\x20may\x20be\x20of\x20assistance\x20in\x20resolving\x20this\x20failure:\nhttps://www\.zaproxy\.org/faq/why-cant-zap-connect-to-my-website/\x20&quot;)%r(FourOhFourRequest,179,&quot;HTTP/1\.1\x20502\x20Bad\x20Gateway\r\ncontent-type:\x20text/plain;\x20charset=UTF-8\r\ncontent-length:\x20287\r\n\r\nAn\x20exception\x20occurred\x20while\x20attempting\x20to\x20connect\x20to:\x20https://null/nice%20ports%2C/Tri%6Eity\.txt%2ebak\nThe\x20exception\x20was:\x20\nNo\x20such\x20host\x20is\x20known\x20\(null\)\nThe\x20following\x20document\x20may\x20be\x20of\x20assistance\x20in\x20resolving\x20this\x20failure:\nhttps://www\.zaproxy\.org/faq/why-cant-zap-connect-to-my-website/\x20&quot;);" tunnel="ssl" method="probed" conf="10"/><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="fingerprint-strings" output="&#xa;  FourOhFourRequest: &#xa;    HTTP/1.1 502 Bad Gateway&#xa;    content-type: text/plain; charset=UTF-8&#xa;    content-length: 287&#xa;    exception occurred while attempting to connect to: https://null/nice%20ports%2C/Tri%6Eity.txt%2ebak&#xa;    exception was: &#xa;    such host is known (null)&#xa;    following document may be of assistance in resolving this failure:&#xa;    https://www.zaproxy.org/faq/why-cant-zap-connect-to-my-website/&#xa;  HTTPOptions: &#xa;    HTTP/1.1 502 Bad Gateway&#xa;    content-type: text/plain; charset=UTF-8&#xa;    content-length: 228&#xa;    exception occurred while attempting to connect to: https://null/&#xa;    exception was: &#xa;    null&#xa;    following document may be of assistance in resolving this failure:&#xa;    https://www.zaproxy.org/faq/why-cant-zap-connect-to-my-website/"><elem key="FourOhFourRequest">&#xa;    HTTP/1.1 502 Bad Gateway&#xa;    content-type: text/plain; charset=UTF-8&#xa;    content-length: 287&#xa;    exception occurred while attempting to connect to: https://null/nice%20ports%2C/Tri%6Eity.txt%2ebak&#xa;    exception was: &#xa;    such host is known (null)&#xa;    following document may be of assistance in resolving this failure:&#xa;    https://www.zaproxy.org/faq/why-cant-zap-connect-to-my-website/</elem>
+<elem key="HTTPOptions">&#xa;    HTTP/1.1 502 Bad Gateway&#xa;    content-type: text/plain; charset=UTF-8&#xa;    content-length: 228&#xa;    exception occurred while attempting to connect to: https://null/&#xa;    exception was: &#xa;    null&#xa;    following document may be of assistance in resolving this failure:&#xa;    https://www.zaproxy.org/faq/why-cant-zap-connect-to-my-website/</elem>
+</script><script id="http-open-proxy" output="Potentially OPEN proxy.&#xa;Methods supported: GET HEAD CONNECTION"/><script id="http-slowloris-check" output="&#xa;  VULNERABLE:&#xa;  Slowloris DOS attack&#xa;    State: LIKELY VULNERABLE&#xa;    IDs:  CVE:CVE-2007-6750&#xa;      Slowloris tries to keep many connections to the target web server open and hold&#xa;      them open as long as possible.  It accomplishes this by opening connections to&#xa;      the target web server and sending a partial request. By doing so, it starves&#xa;      the http server&apos;s resources causing Denial Of Service.&#xa;      &#xa;    Disclosure date: 2009-09-17&#xa;    References:&#xa;      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750&#xa;      http://ha.ckers.org/slowloris/&#xa;"><table key="CVE-2007-6750">
+<elem key="title">Slowloris DOS attack</elem>
+<elem key="state">LIKELY VULNERABLE</elem>
+<table key="ids">
+<elem>CVE:CVE-2007-6750</elem>
+</table>
+<table key="description">
+<elem>Slowloris tries to keep many connections to the target web server open and hold&#xa;them open as long as possible.  It accomplishes this by opening connections to&#xa;the target web server and sending a partial request. By doing so, it starves&#xa;the http server&apos;s resources causing Denial Of Service.&#xa;</elem>
+</table>
+<table key="dates">
+<table key="disclosure">
+<elem key="year">2009</elem>
+<elem key="day">17</elem>
+<elem key="month">09</elem>
+</table>
+</table>
+<elem key="disclosure">2009-09-17</elem>
+<table key="exploit_results">
+</table>
+<table key="refs">
+<elem>https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750</elem>
+<elem>http://ha.ckers.org/slowloris/</elem>
+</table>
+</table>
+</script><script id="http-title" output="ZAP API UI"><elem key="title">ZAP API UI</elem>
+</script><script id="ssl-cert" output="Subject: commonName=localhost/organizationName=ZAP/countryName=xx&#xa;Subject Alternative Name: DNS:localhost&#xa;Not valid before: 2026-07-25T19:05:45&#xa;Not valid after:  2027-07-28T19:05:45"><table key="subject">
+<elem key="commonName">localhost</elem>
+<elem key="countryName">xx</elem>
+<elem key="organizationName">ZAP</elem>
+<elem key="organizationalUnitName">Zed Attack Proxy Project</elem>
+<elem key="emailAddress">zaproxy-develop@googlegroups.com</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">Zed Attack Proxy Root CA</elem>
+<elem key="countryName">xx</elem>
+<elem key="organizationName">ZAP Root CA</elem>
+<elem key="organizationalUnitName">ZAP Root CA</elem>
+<elem key="localityName">65f93c83f8fa8cf</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">BIGNUM: 073E4948</elem>
+<elem key="exponent">BIGNUM: 073E4A10</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="value">30:82:01:22:30:0D:06:09:2A:86:48:86:F7:0D:01:01:01:05:00:03:82:01:0F:00:30:82:01:0A:02:82:01:01:00:99:74:E6:14:9E:FD:12:6A:DA:BD:5E:63:B9:64:D1:54:94:01:93:F1:A6:66:3A:75:AC:3D:17:45:5C:33:8F:1D:56:2C:8C:FF:B3:EC:CC:B5:7E:82:0E:3A:F9:02:2C:C0:6A:9F:E1:09:93:99:02:59:17:3A:AF:93:FD:2D:28:F8:93:EA:5A:89:2D:F8:4E:41:43:BF:FE:82:AE:FE:A4:14:1A:5B:A4:40:1B:B6:28:E8:85:7B:61:9E:7E:11:D7:05:D4:1D:30:44:BA:8A:87:89:D4:E5:9A:E9:81:1B:5F:1A:E4:79:4A:85:83:6C:28:58:5C:6A:72:4F:46:92:07:EF:00:DF:66:F6:1B:29:3F:9B:DA:CE:89:57:F9:62:23:FF:7E:48:C7:A2:2B:5F:E4:4D:16:05:22:3A:D6:88:92:53:C4:64:BC:93:38:22:83:ED:44:FB:BC:2A:8A:9D:52:67:34:DF:80:AE:44:0C:80:6F:F2:53:26:07:16:44:F7:DB:CB:7E:F5:C7:68:3E:2C:22:36:06:3B:46:9A:D5:FB:64:CD:A9:C5:6F:D5:D1:BA:10:00:A0:5E:2C:02:B8:91:E1:C3:16:E1:9F:DA:C4:28:E0:3C:D3:C6:2F:C8:E7:39:7F:BA:22:AA:61:91:21:F0:A2:E5:0D:01:E7:3B:A3:4E:93:02:03:01:00:01</elem>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+</table>
+<table>
+<elem key="value">keyid:30:82:01:22:30:0D:06:09:2A:86:48:86:F7:0D:01:01:01:05:00:03:82:01:0F:00:30:82:01:0A:02:82:01:01:00:BB:6B:19:9C:19:61:A8:9D:35:D5:E6:71:DB:6F:03:EF:C7:6B:5B:3D:D0:80:C6:11:DD:5D:E8:99:30:BA:2D:83:13:48:8A:0F:FB:FE:48:04:45:80:69:C9:B2:88:9C:10:36:FC:F1:53:8C:41:9F:0B:5B:1F:E8:A1:97:89:D1:FB:0B:48:BE:4E:AA:DA:C3:59:4E:5E:69:95:97:39:00:11:9B:F5:27:BE:FB:9C:CE:C2:16:46:D4:CC:F9:C7:FF:86:6B:0C:6C:D3:84:4F:FC:4A:E9:E3:97:8A:E2:40:20:FB:EF:F5:9E:9E:B0:BB:82:E0:74:BD:22:BE:C2:25:A8:00:44:BE:C0:85:D6:94:21:C7:9F:37:20:39:FD:5A:3E:7A:81:59:2E:83:4A:A8:11:7B:A4:50:74:39:34:28:87:9A:89:23:8D:0D:0B:C5:76:A3:00:3A:DE:DC:1E:3A:DF:B6:67:6E:A2:08:DE:BC:4E:D8:F3:67:F6:FB:2D:5F:C8:3C:9E:41:D0:FD:5C:E6:F3:E3:C1:32:57:3F:EE:5D:E0:3D:28:42:09:BA:69:03:98:59:C1:C8:54:60:8B:1B:99:D4:21:5B:9E:B6:33:E1:89:39:8B:8D:01:F9:B4:D4:7B:E3:0B:82:44:64:6A:05:52:73:A6:76:17:9F:DB:67:B0:67:02:03:01:00:01&#xa;</elem>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+</table>
+<table>
+<elem key="value">CA:FALSE</elem>
+<elem key="name">X509v3 Basic Constraints</elem>
+</table>
+<table>
+<elem key="value">TLS Web Server Authentication</elem>
+<elem key="name">X509v3 Extended Key Usage</elem>
+</table>
+<table>
+<elem key="value">DNS:localhost</elem>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-07-25T19:05:45</elem>
+<elem key="notAfter">2027-07-28T19:05:45</elem>
+</table>
+<elem key="md5">3c8edd8c13640de722178a11fcbd78ae</elem>
+<elem key="sha1">95d4179752ac39fb0a6b26769ff797ed1e48ffe9</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIGKDCCBRCgAwIBAgIGBqpoE9ktMA0GCSqGSIb3DQEBCwUAMHYxITAfBgNVBAMM&#xa;GFplZCBBdHRhY2sgUHJveHkgUm9vdCBDQTEYMBYGA1UEBwwPNjVmOTNjODNmOGZh&#xa;OGNmMRQwEgYDVQQKDAtaQVAgUm9vdCBDQTEUMBIGA1UECwwLWkFQIFJvb3QgQ0Ex&#xa;CzAJBgNVBAYTAnh4MB4XDTI2MDcyNTE5MDU0NVoXDTI3MDcyODE5MDU0NVowgYMx&#xa;EjAQBgNVBAMMCWxvY2FsaG9zdDEhMB8GA1UECwwYWmVkIEF0dGFjayBQcm94eSBQ&#xa;cm9qZWN0MQwwCgYDVQQKDANaQVAxCzAJBgNVBAYTAnh4MS8wLQYJKoZIhvcNAQkB&#xa;FiB6YXByb3h5LWRldmVsb3BAZ29vZ2xlZ3JvdXBzLmNvbTCCASIwDQYJKoZIhvcN&#xa;AQEBBQADggEPADCCAQoCggEBAJl05hSe/RJq2r1eY7lk0VSUAZPxpmY6daw9F0Vc&#xa;M48dViyM/7PszLV+gg46+QIswGqf4QmTmQJZFzqvk/0tKPiT6lqJLfhOQUO//oKu&#xa;/qQUGlukQBu2KOiFe2GefhHXBdQdMES6ioeJ1OWa6YEbXxrkeUqFg2woWFxqck9G&#xa;kgfvAN9m9hspP5vazolX+WIj/35Ix6IrX+RNFgUiOtaIklPEZLyTOCKD7UT7vCqK&#xa;nVJnNN+ArkQMgG/yUyYHFkT328t+9cdoPiwiNgY7RprV+2TNqcVv1dG6EACgXiwC&#xa;uJHhwxbhn9rEKOA808YvyOc5f7oiqmGRIfCi5Q0B5zujTpMCAwEAAaOCAqwwggKo&#xa;MIIBMwYDVR0OBIIBKgSCASYwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB&#xa;AQCZdOYUnv0Satq9XmO5ZNFUlAGT8aZmOnWsPRdFXDOPHVYsjP+z7My1foIOOvkC&#xa;LMBqn+EJk5kCWRc6r5P9LSj4k+paiS34TkFDv/6Crv6kFBpbpEAbtijohXthnn4R&#xa;1wXUHTBEuoqHidTlmumBG18a5HlKhYNsKFhcanJPRpIH7wDfZvYbKT+b2s6JV/li&#xa;I/9+SMeiK1/kTRYFIjrWiJJTxGS8kzgig+1E+7wqip1SZzTfgK5EDIBv8lMmBxZE&#xa;99vLfvXHaD4sIjYGO0aa1ftkzanFb9XRuhAAoF4sAriR4cMW4Z/axCjgPNPGL8jn&#xa;OX+6IqphkSHwouUNAec7o06TAgMBAAEwggE3BgNVHSMEggEuMIIBKoCCASYwggEi&#xa;MA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC7axmcGWGonTXV5nHbbwPvx2tb&#xa;PdCAxhHdXeiZMLotgxNIig/7/kgERYBpybKInBA2/PFTjEGfC1sf6KGXidH7C0i+&#xa;Tqraw1lOXmmVlzkAEZv1J777nM7CFkbUzPnH/4ZrDGzThE/8Sunjl4riQCD77/We&#xa;nrC7guB0vSK+wiWoAES+wIXWlCHHnzcgOf1aPnqBWS6DSqgRe6RQdDk0KIeaiSON&#xa;DQvFdqMAOt7cHjrftmduogjevE7Y82f2+y1fyDyeQdD9XObz48EyVz/uXeA9KEIJ&#xa;umkDmFnByFRgixuZ1CFbnrYz4Yk5i40B+bTUe+MLgkRkagVSc6Z2F5/bZ7BnAgMB&#xa;AAEwCQYDVR0TBAIwADATBgNVHSUEDDAKBggrBgEFBQcDATAUBgNVHREEDTALggls&#xa;b2NhbGhvc3QwDQYJKoZIhvcNAQELBQADggEBAKqMzMkofjOH7nhUvrxTwCAsJ4vK&#xa;JqQLr0+ExdCLX21aIuPzsmw6CWbSra+hdKPOzPdkd7UiMIwIXFrpn1X36IsFHrfS&#xa;lov9/yCePDdH72uE7v4fMszNlJ4ecS0zx1AA7LcZtiBihUbbB9iO4G/DXdx3AXjY&#xa;Xc/BQOoLjPFfnrLx/5FDhOtUoBq/U5dzMfcgyFul4DioAeRFeKwU//6LjYoiOAgt&#xa;PHAkTDt5rfK02A8b/YlUOrnYjBTB8VO859z3m2+/GOougJcABurbDTrONpMFE/q3&#xa;nfknkfMJFBcbsR9MmqoJKZezGnygyaZWlI5vU2nOxAXi6lbiD3z0hvyCaGA=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="ssl-date" output="TLS randomness does not represent time"></script><script id="sslv2-drown" output="&#xa;"></script><script id="tls-alpn" output="&#xa;  http/1.1&#xa;  h2"><elem>http/1.1</elem>
+<elem>h2</elem>
+</script></port>
+<port protocol="tcp" portid="8884"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="http" product="Microsoft HTTPAPI httpd" version="2.0" extrainfo="SSDP/UPnP" ostype="Windows" method="probed" conf="10"><cpe>cpe:/o:microsoft:windows</cpe></service><script id="clamav-exec" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-csrf" output="Couldn&apos;t find any CSRF vulnerabilities."/><script id="http-dombased-xss" output="Couldn&apos;t find any DOM based XSS."/><script id="http-jsonp-detection" output="&#xa;The following JSONP endpoints were detected: &#xa;/&#x9;Completely controllable from URL"><table key="jsonp-endpoints">
+<elem>/</elem>
+</table>
+</script><script id="http-majordomo2-dir-traversal" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-phpmyadmin-dir-traversal" output="&#xa;  VULNERABLE:&#xa;  phpMyAdmin grab_globals.lib.php subform Parameter Traversal Local File Inclusion&#xa;    State: UNKNOWN (unable to test)&#xa;    IDs:  CVE:CVE-2005-3299&#xa;      PHP file inclusion vulnerability in grab_globals.lib.php in phpMyAdmin 2.6.4 and 2.6.4-pl1 allows remote attackers to include local files via the $__redirect parameter, possibly involving the subform array.&#xa;      &#xa;    Disclosure date: 2005-10-nil&#xa;    Extra information:&#xa;      ../../../../../etc/passwd :&#xa;  {&quot;isAlive&quot;:true,&quot;clientVersion&quot;:&quot;10.0.77.0&quot;,&quot;success&quot;:false,&quot;data&quot;:null,&quot;serviceTag&quot;:&quot;&quot;,&quot;localTime&quot;:1787598478,&quot;Type&quot;:&quot;SAConsumer&quot;,&quot;Exception&quot;:{&quot;Code&quot;:&quot;11&quot;,&quot;Message&quot;:&quot;No referrer&quot;,&quot;Recovery&quot;:false,&quot;Type&quot;:&quot;ConnectionRejected&quot;},&quot;OSName&quot;:null,&quot;OSVersion&quot;:null}&#xa;    References:&#xa;      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2005-3299&#xa;      http://www.exploit-db.com/exploits/1244/&#xa;"><table key="CVE-2005-3299">
+<elem key="title">phpMyAdmin grab_globals.lib.php subform Parameter Traversal Local File Inclusion</elem>
+<elem key="state">UNKNOWN (unable to test)</elem>
+<table key="ids">
+<elem>CVE:CVE-2005-3299</elem>
+</table>
+<table key="description">
+<elem>PHP file inclusion vulnerability in grab_globals.lib.php in phpMyAdmin 2.6.4 and 2.6.4-pl1 allows remote attackers to include local files via the $__redirect parameter, possibly involving the subform array.&#xa;</elem>
+</table>
+<table key="dates">
+<table key="disclosure">
+<elem key="year">2005</elem>
+<elem key="dat">10</elem>
+<elem key="month">10</elem>
+</table>
+</table>
+<elem key="disclosure">2005-10-nil</elem>
+<table key="extra_info">
+<elem>../../../../../etc/passwd :&#xa;{&quot;isAlive&quot;:true,&quot;clientVersion&quot;:&quot;10.0.77.0&quot;,&quot;success&quot;:false,&quot;data&quot;:null,&quot;serviceTag&quot;:&quot;&quot;,&quot;localTime&quot;:1787598478,&quot;Type&quot;:&quot;SAConsumer&quot;,&quot;Exception&quot;:{&quot;Code&quot;:&quot;11&quot;,&quot;Message&quot;:&quot;No referrer&quot;,&quot;Recovery&quot;:false,&quot;Type&quot;:&quot;ConnectionRejected&quot;},&quot;OSName&quot;:null,&quot;OSVersion&quot;:null}</elem>
+</table>
+<table key="refs">
+<elem>https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2005-3299</elem>
+<elem>http://www.exploit-db.com/exploits/1244/</elem>
+</table>
+</table>
+</script><script id="http-server-header" output="Microsoft-HTTPAPI/2.0"><elem>Microsoft-HTTPAPI/2.0</elem>
+</script><script id="http-stored-xss" output="Couldn&apos;t find any stored XSS vulnerabilities."/><script id="http-title" output="Site doesn&apos;t have a title (text/javascript; charset=utf-8)."></script><script id="http-trane-info" output="Problem with XML parsing of /evox/about"/><script id="http-vuln-cve2010-0738" output="&#xa;  /jmx-console/: Authentication was not required&#xa;"/><script id="http-vuln-cve2015-1427" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-vuln-cve2017-1001000" output="ERROR: Script execution failed (use -d to debug)"/></port>
+</ports>
+<hostscript><script id="samba-vuln-cve-2012-1182" output="Could not negotiate a connection:SMB: Failed to receive bytes: ERROR">false</script><script id="smb-vuln-ms10-054" output="false">false</script><script id="smb-vuln-ms10-061" output="Could not negotiate a connection:SMB: Failed to receive bytes: ERROR">false</script><script id="smb2-security-mode" output="&#xa;  2.02: &#xa;    Message signing enabled and required"><table key="2.02">
+<elem>Message signing enabled and required</elem>
+</table>
+</script><script id="smb2-time" output="&#xa;  date: 2026-08-24T19:08:17&#xa;  start_date: N/A"><elem key="date">2026-08-24T19:08:17</elem>
+<elem key="start_date">N/A</elem>
+</script></hostscript><times srtt="0" rttvar="0" to="100000"/>
+</host>
+<runstats><finished time="1787599030" timestr="Tue Aug 25 00:47:10 2026" elapsed="728.05" summary="Nmap done at Tue Aug 25 00:47:10 2026; 1 IP address (1 host up) scanned in 728.05 seconds" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
